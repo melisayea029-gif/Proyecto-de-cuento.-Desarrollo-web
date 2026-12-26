@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi cuenta </title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <a href="index.html" class="logo"><img src="img/ranita.png" alt="" class="logo-img"> Cuentos</a>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="cuento.html">Cuentos</a></li>
+                <li><a href="cuenta.html">Iniciar Sesión</a></li>
+                <li><a href="cuenta.html">Mi cuenta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cuenta">
+        <section id="login">
+            <h1>Iniciar Sesión</h1>
+            <form id="form-login">
+                <label for="nombre">Tu Nombre</label>
+                <input type="text" id="nombre" required>
+                <button type="submit">Iniciar Sesión</button>
+            </form>
+        </section>
+
+        <section id="cuenta" hidden>
+            <h1 id="saludo" ></h1>
+            <button type="button" id="boton-salir">Cerrar Sesión</button>
+
+            <h2>Subir mi cuento</h2>
+            <form id="form-cuento">
+                <label for="titulo">Título del cuento</label>
+                <input type="text" id="titulo" required>
+
+                <label for="texto">Tu cuento</label>
+                <textarea id="texto" rows="8" required></textarea>
+
+                <button type="submit">Subir Cuento</button>
+            </form>
+
+            <h2>Mis Cuentos</h2>
+            <div id="lista-cuentos"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cuentos. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/pagina.js"></script>
+    <script src="js/cuenta.js"></script>
+
+</body>
+</html>

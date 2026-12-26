@@ -245,3 +245,70 @@ main {
     text-align: center;
     color: var(--verde-oscuro);
 }
+
+[hidden] {
+    display: none !important;
+}
+
+.cuenta {
+    max-width: 700px;
+}
+
+.cuenta section {
+    background-color: var(--papel-oscuro);
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 6px 14px rgba(74, 59, 42, 0.2);
+}
+
+.cuenta h1, 
+.cuenta h2 {
+    color: var(--verde-oscuro);
+    margin-bottom: 14px;
+}
+
+.cuenta h2{
+    margin-top: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border: 2px solid var(--verde-oscuro);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: var(--papel);
+    color: var (--tinta);
+}
+
+button {
+    padding: 10px 20px;
+    background-color: var(--verde-oscuro);
+    color: var(--papel);
+    border: none;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--verde);
+}
+
+.mi-cuento {
+    border-top: 2px dashed var(--verde);
+    padding-top: 14px;
+    margin-top: 18px;
+}
+

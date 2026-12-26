@@ -43,6 +43,11 @@ nav {
     text-decoration: none;
 }
 
+.logo-img {
+    height: 40px;
+    vertical-align: middle;
+}
+
 nav ul {
     list-style: none;
     display: flex;
@@ -165,4 +170,39 @@ main {
     0%   { transform: translateY(0) scale(1); }
     50%  { transform: translateY(-70px) scale(1.2); }
     100% { transform: translateY(0) scale(1); }
+}
+
+.estanque {
+    height: auto;
+    background: none;
+    border-radius: 16px;
+    max-width: 360px;
+    margin: 0 auto;
+}
+
+.estanque img {
+    display: block;
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(74, 59, 42, 0.25);
+}
+
+.nenufar {
+    width: 10px;
+    height: 10px;
+    background: none;
+    border: none;
+}
+
+#cuento1 .nenufar { left: 80%; top: 60%; }
+#cuento2 .nenufar { left: 78%; top: 91%; }
+#cuento3 .nenufar { left: 22%; top: 87%; }
+
+#ranita img {
+    display: block;
+    width: 70px;
+}
+
+#ranita.saltando img {
+    animation: salto 0.7s ease-in-out;
 }

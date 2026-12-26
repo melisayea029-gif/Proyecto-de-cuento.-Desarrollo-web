@@ -19,3 +19,125 @@ body {
     color: var(--tinta);
     line-height: 1.6;
 }
+
+header {
+    background-color: var(--verde-oscuro);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 24px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--papel);
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav ul a {
+    color: var(--papel);
+    text-decoration: none;
+}
+
+nav ul a:hover {
+    color: var(--celeste);
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.cuento {
+    background-color: var(--papel-oscuro);
+    border-radius: 20px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 6px 14px rgba(74, 59, 42, 0.2);
+}
+
+.cuento h2 {
+    margin-bottom: 10px;
+}
+
+.estanque {
+    position: relative;
+    height: 220px;
+    background: radial-gradient(ellipse at center, #d6eef5 0%, var(--celeste) 60%, #9fcfdc 100%);
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.nenufar {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 70px;
+    height: 45px;
+    background-color: var(--verde);
+    border: 3px solid var(--verde-oscuro);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.cuento a {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 20px;
+    background-color: var(--verde-oscuro);
+    color: var(--papel);
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.cuento a:hover {
+    background-color: var(--verde);
+}
+
+.cuento {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    text-align: left;
+}
+
+.estanque {
+    margin-bottom: 0;
+}
+
+.cuento:nth-child(even) .estanque {
+    order: 2;
+}
+
+@media (max-width: 700px) {
+    .cuento {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .cuento:nth-child(even) .estanque {
+        order: 0;
+    }
+}

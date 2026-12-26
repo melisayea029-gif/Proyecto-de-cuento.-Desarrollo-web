@@ -206,3 +206,42 @@ main {
 #ranita.saltando img {
     animation: salto 0.7s ease-in-out;
 }
+
+.Lectura {
+    max-width: 700px;
+    gap: 80px;
+}
+
+.historia {
+    scroll-margin-top: 90px;
+}
+
+.historia h1{
+    color: var(--verde-oscuro);
+    text-align: center;
+}
+
+.autor {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.historia img{
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(74, 59, 42, 0.25);
+}
+
+.historia p{
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.volver {
+    text-align: center;
+    color: var(--verde-oscuro);
+}

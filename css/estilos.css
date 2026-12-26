@@ -1,0 +1,21 @@
+:root {
+    --papel: #f6ecd3;
+    --papel-oscuro: #eadbb5;
+    --verde: #7fa650;
+    --verde-oscuro: #3f5e2a;
+    --celeste: #bfe0ea;
+    --tinta: #4a3b2a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: var(--papel);
+    color: var(--tinta);
+    line-height: 1.6;
+}

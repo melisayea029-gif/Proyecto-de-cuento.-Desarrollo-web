@@ -141,3 +141,28 @@ main {
         order: 0;
     }
 }
+
+#ranita {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 2.5rem;
+    z-index: 5;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: top 0.7s ease-in-out, left 0.7s ease-in-out;
+}
+
+#ranita span {
+    display: inline-block;
+}
+
+#ranita.saltando span {
+    animation: salto 0.7s ease-in-out;
+}
+
+@keyframes salto {
+    0%   { transform: translateY(0) scale(1); }
+    50%  { transform: translateY(-70px) scale(1.2); }
+    100% { transform: translateY(0) scale(1); }
+}

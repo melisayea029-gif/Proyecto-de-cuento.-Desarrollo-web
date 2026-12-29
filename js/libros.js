@@ -1,23 +1,32 @@
+//lIBROS DE OPEN LIBRARY
+
+//se busca el estante donde van a ir los libros
 const estante = document.querySelector("#libros-contenido");
 
 async function traerLibros() {
+    //si no tiene estante no se hace nada
     if (!estante) return;
 
     try {
+        //la dirección del pedido
     const direccion =
         "https://openlibrary.org/search.json?q=cuentos+infantiles+language:spa&limit=20&fields=key,title,author_name,cover_i";
 
+    //pedimos y esperamos respuesta
     const respuesta = await fetch(direccion);
 
+    //si hubo error se avisa
     if (!respuesta.ok) {
         throw new Error("Open Library respondió con el error " + respuesta.status);
     }
 
-
+    //el json se convierte en datos de JS
     const datos = await respuesta.json();
 
+    //quedamos con aquetos con portada y un máximo de 6
     const libros = datos.docs.filter((libro) => libro.cover_i).slice(0, 6);
 
+    //se vacia el estante
     estante.innerHTML = "";
 
     if (libros.length === 0) {
@@ -25,6 +34,7 @@ async function traerLibros() {
         return;
     }
 
+    //se arma una tarjeta por cada libro
     libros.forEach((libro) => {
         const tarjeta = document.createElement("article");
         tarjeta.classList.add("libro");
@@ -55,5 +65,5 @@ async function traerLibros() {
     }
 }
 
-
+//se ejecuta la funcion al abrir la página
 traerLibros();

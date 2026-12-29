@@ -1,3 +1,6 @@
+//CUENTA E INICIO DE SESIÓN
+//buscamos todas las piezas de la página
+
 const login = document.querySelector("#login");
 const cuenta = document.querySelector("#cuenta");
 const formLogin = document.querySelector("#form-login");
@@ -6,11 +9,13 @@ const saludo = document.querySelector("#saludo");
 const botonSalir = document.querySelector("#boton-salir");
 const listaCuentos = document.querySelector("#lista-cuentos");
 
+//trae los cuentos guardados
 function obtenerCuentos() {
     const guardado = localStorage.getItem("misCuentos");
     return guardado ? JSON.parse(guardado) : [];
 }
 
+//dibuja los cuentos guardados en la página
 function mostrarCuentos() {
     const cuentos = obtenerCuentos();
     listaCuentos.innerHTML = "";
@@ -35,6 +40,7 @@ function mostrarCuentos() {
         });
     }
 
+    //decide mostrar la pantalla de entrar o la de la cuenta
         function mostrarPantalla() {
             const usuario = localStorage.getItem("usuario");
 
@@ -49,6 +55,7 @@ function mostrarCuentos() {
             }
         }
 
+        //al enviar el formulario de inicio de sesión
         formLogin.addEventListener("submit", (evento) => {
             evento.preventDefault();
             const nombre= document.querySelector("#nombre").value.trim();
@@ -59,11 +66,14 @@ function mostrarCuentos() {
             mostrarPantalla();
         });
 
+
+    //al presionar cerrar sesión
         botonSalir.addEventListener("click", () => {
             localStorage.removeItem("usuario");
             mostrarPantalla();
         });
 
+        //al enviar el formulario para nuevo cuento
         formCuento.addEventListener("submit", (evento) => {
             evento.preventDefault();
             const titulo = document.querySelector("#titulo").value.trim();
@@ -78,4 +88,5 @@ function mostrarCuentos() {
             mostrarCuentos();
         });
 
+        //al abrir la página, muestra la pantalla que corresponda
         mostrarPantalla();

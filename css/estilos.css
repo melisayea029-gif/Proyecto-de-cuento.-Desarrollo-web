@@ -65,6 +65,7 @@ nav ul a:hover {
     text-decoration: underline;
 }
 
+/*Página de cuentos*/
 main {
     max-width: 900px;
     margin: 0 auto;
@@ -74,6 +75,7 @@ main {
     gap: 60px;
 }
 
+/*tarjetas*/
 .cuento {
     background-color: var(--papel-oscuro);
     border-radius: 20px;
@@ -106,6 +108,8 @@ main {
     transform: translate(-50%, -50%);
 }
 
+
+/*botón de leer más*/
 .cuento a {
     display: inline-block;
     margin-top: 14px;
@@ -147,6 +151,8 @@ main {
     }
 }
 
+
+/*rana que salta*/
 #ranita {
     position: absolute;
     top: 0;
@@ -172,6 +178,8 @@ main {
     100% { transform: translateY(0) scale(1); }
 }
 
+
+/*Portadas de los cuentos*/
 .estanque {
     height: auto;
     background: none;
@@ -187,6 +195,7 @@ main {
     box-shadow: 0 4px 10px rgba(74, 59, 42, 0.25);
 }
 
+/*se hace invisible el nenufar para que no se vea en la portada, pero sigue existiendo para que la rana salte al lugar correcto*/
 .nenufar {
     width: 10px;
     height: 10px;
@@ -194,10 +203,13 @@ main {
     border: none;
 }
 
+/*lugar donde cae la ranita*/
 #cuento1 .nenufar { left: 80%; top: 60%; }
 #cuento2 .nenufar { left: 78%; top: 91%; }
 #cuento3 .nenufar { left: 22%; top: 87%; }
 
+
+/*ranita en la página de lectura*/
 #ranita img {
     display: block;
     width: 70px;
@@ -207,6 +219,7 @@ main {
     animation: salto 0.7s ease-in-out;
 }
 
+/*Página de lectura*/
 .Lectura {
     max-width: 700px;
     gap: 80px;
@@ -246,6 +259,7 @@ main {
     color: var(--verde-oscuro);
 }
 
+/*Página de inicio de sesión y formularios*/
 [hidden] {
     display: none !important;
 }
@@ -311,6 +325,7 @@ button:hover {
     margin-top: 18px;
 }
 
+/*Estante de Open Library*/
 .libros {
     text-align: center;
 }
@@ -364,4 +379,41 @@ button:hover {
 .libro a:hover {
     background-color: var(--verde);
 }   
+
+/*Pie de página*/
+footer {
+    background-color: var(--verde-oscuro);
+    color: var(--papel);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+/*Ajustes responsivos*/
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+        padding: 12px;
+}
+
+nav ul {
+    justify-content: center;
+    gap: 12px;
+}
+
+main {
+    padding: 20px 10px;
+    gap: 40px;
+}
+
+.cuento {
+    padding: 16px;
+}
+
+#ranita img{
+    width: 50px;
+}
+
+}
 

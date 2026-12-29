@@ -32,6 +32,8 @@ function mostrarCuentos() {
 
         articulo.append(titulo, texto);
         listaCuentos.appendChild(articulo);
+        });
+    }
 
         function mostrarPantalla() {
             const usuario = localStorage.getItem("usuario");
@@ -60,7 +62,7 @@ function mostrarCuentos() {
         botonSalir.addEventListener("click", () => {
             localStorage.removeItem("usuario");
             mostrarPantalla();
-        }
+        });
 
         formCuento.addEventListener("submit", (evento) => {
             evento.preventDefault();
